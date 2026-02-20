@@ -1,0 +1,36 @@
+4. PHP zadatak
+
+4.1. Kreirati REST JSON api, koji prikazuje u json formatu sve porudzbine sa stavkama koje se nalaze u bazi
+
+Napomena: strukturu tabele videti u zadataku 5
+Pisati Objektno orijentisan PHP.
+
+4.2. Napraviti REST JSON api, koji prima podatake preko servisa, i snima podatke u bazi.
+
+Web servis treba da omogući registraciju korisnika spolja kada neko pozove web servis sa prosledjenim podacima.
+
+Obratiti paznju na segment sigurnosti, da bi samo verifikovani korisnici mogli da koriste servis.
+
+Pisati Objektno orijentisan PHP.
+
+4.3. Napraviti php skriptu koja koristi servis iz tacke 4.2. tako da preko json rest API-ja moze da registruje korisnika sa podacima: ime, prezime, email, telefon, username, password, grad, postanski broj, adresa.
+
+Pisati Objektno orijentisan PHP.
+
+
+
+Zadatak 5: SQL
+
+Data je relaciona šema:
+
+User (id, firstname, lastname, phone, email, dateCreate, dateEdit)
+Order(id, userId, value, dateCreate, dateEdit)
+OrderItem(id, orderId, value, productId)
+Product(id, name, price)
+
+-prikaz svih porudzbina napravljenih u poslednja 3 dana
+-prikažite listu porudzbina sa id-jem, ukupnu vrednost porudžbine, imenom i prezimenom korisnika koji je porucio
+-prikazati sve korisnike sa ukupnim brojem njihovih porudzbina
+-Prosecan broj proizvoda po porudzbini
+-prikazati 3 najprodavanija proizvoda
+-prikazati sve korisnike koji imaju porudzbine vece od prosecne 
